@@ -1,0 +1,137 @@
+{
+  "issues": [
+    {
+      "id": "iss-001",
+      "title": "Severe Water Leakage from Main Line",
+      "description": "The main drinking water pipe has burst near Sector 5 market, wasting thousands of liters of clean water and causing minor flooding on the road.",
+      "category": "Water Supply",
+      "urgency": "high",
+      "location": "Sector 5 Market Road, near Central Park, Delhi",
+      "reporterName": "Rajesh Kumar",
+      "status": "in_progress",
+      "createdAt": "2026-07-06T09:30:00.000Z",
+      "updates": [
+        {
+          "status": "pending",
+          "note": "Complaint registered successfully.",
+          "timestamp": "2026-07-06T09:30:00.000Z"
+        },
+        {
+          "status": "investigating",
+          "note": "Assigned to Delhi Jal Board Junior Engineer.",
+          "timestamp": "2026-07-06T11:15:00.000Z"
+        },
+        {
+          "status": "in_progress",
+          "note": "Repair team has reached the site. Excavation in progress to replace the damaged pipeline segment.",
+          "timestamp": "2026-07-06T14:00:00.000Z"
+        }
+      ],
+      "aiAnalysis": "Water line rupture. High severity due to potable water wastage and potential road subsidence/traffic disruption."
+    },
+    {
+      "id": "iss-002",
+      "title": "Deep Potholes Creating Accident Risk",
+      "description": "There are three very deep potholes right after the main flyover exit, making it highly dangerous for two-wheelers, especially at night when streetlights are dim.",
+      "category": "Roads & Footpaths",
+      "urgency": "critical",
+      "location": "Koramangala 100 Feet Road, near Sony World Junction, Bengaluru, Karnataka",
+      "reporterName": "Ananya Sharma",
+      "status": "investigating",
+      "createdAt": "2026-07-06T18:45:00.000Z",
+      "updates": [
+        {
+          "status": "pending",
+          "note": "Complaint registered with geolocation data.",
+          "timestamp": "2026-07-06T18:45:00.000Z"
+        },
+        {
+          "status": "investigating",
+          "note": "Inspection scheduled by BBMP ward engineer to evaluate depth and arrange cold-mix asphalt.",
+          "timestamp": "2026-07-07T08:00:00.000Z"
+        }
+      ],
+      "aiAnalysis": "Pothole on high-traffic exit. Critical urgency due to high speed exit traffic and risk to two-wheeler riders."
+    },
+    {
+      "id": "iss-003",
+      "title": "Streetlights Not Working for Over a Week",
+      "description": "A stretch of 5 streetlights from House 102 to 125 is completely dark. This has raised safety concerns for women and senior citizens walking in the evening.",
+      "category": "Electricity & Lighting",
+      "urgency": "medium",
+      "location": "Lane 4, Shastri Nagar, Jaipur, Rajasthan",
+      "reporterName": "Amit Patel",
+      "status": "resolved",
+      "createdAt": "2026-07-04T12:00:00.000Z",
+      "updates": [
+        {
+          "status": "pending",
+          "note": "Complaint registered successfully.",
+          "timestamp": "2026-07-04T12:00:00.000Z"
+        },
+        {
+          "status": "investigating",
+          "note": "Complaint routed to local electricity board maintenance cell.",
+          "timestamp": "2026-07-05T09:00:00.000Z"
+        },
+        {
+          "status": "in_progress",
+          "note": "New LED bulbs and wiring inspection scheduled.",
+          "timestamp": "2026-07-05T15:30:00.000Z"
+        },
+        {
+          "status": "resolved",
+          "note": "Faulty underground cable replaced. All 5 LED streetlights are now fully functional. Photos uploaded for verification.",
+          "timestamp": "2026-07-06T16:20:00.000Z"
+        }
+      ],
+      "aiAnalysis": "Public lighting outage. Medium urgency. Safety hazard for pedestrians in residential zone."
+    },
+    {
+      "id": "iss-004",
+      "title": "water pipe",
+      "description": "bad condition",
+      "category": "Others",
+      "urgency": "medium",
+      "location": "Indiranagar, Bengaluru, Karnataka",
+      "imageUrl": "https://images.unsplash.com/photo-1594913785162-e67853f2352f?q=80&w=600&auto=format&fit=crop",
+      "reporterName": "priya",
+      "status": "pending",
+      "createdAt": "2026-07-07T06:30:48.946Z",
+      "updates": [
+        {
+          "status": "pending",
+          "note": "Complaint registered. AI automated routing completed.",
+          "timestamp": "2026-07-07T06:30:48.946Z"
+        }
+      ],
+      "aiAnalysis": "AI Summary: No automated analysis available. | Action: Inspect issue location and details.",
+      "upvotes": 1,
+      "mapX": 22,
+      "mapY": 24
+    },
+    {
+      "id": "iss-005",
+      "title": "broken water pipe",
+      "description": "problem is big",
+      "category": "Water Supply & Sewerage",
+      "urgency": "medium",
+      "location": "Shastri Nagar, Jaipur, Rajasthan",
+      "imageUrl": "https://images.unsplash.com/photo-1594913785162-e67853f2352f?q=80&w=600&auto=format&fit=crop",
+      "reporterName": "Priya",
+      "status": "pending",
+      "createdAt": "2026-07-07T06:41:26.496Z",
+      "updates": [
+        {
+          "status": "pending",
+          "note": "Complaint registered. AI automated routing completed.",
+          "timestamp": "2026-07-07T06:41:26.496Z"
+        }
+      ],
+      "aiAnalysis": "AI Summary: broken water pipe. Reported issue requires attention from Water Supply & Sewerage department. | Action: Inspect the location and assess the situation. Assign appropriate maintenance crew based on urgency level.",
+      "upvotes": 1,
+      "mapX": 34,
+      "mapY": 36
+    }
+  ]
+}
